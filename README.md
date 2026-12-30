@@ -12,7 +12,7 @@ Background in electronics and communication engineering (BTech, minor in AI) and
 | Project | What it shows | Stack |
 | --- | --- | --- |
 | [Flood Susceptibility Mapping](https://github.com/vasuchauhan/Flood-Susceptibility-Mapping) | Maps flood-prone ground in Kullu, Himachal Pradesh, from 10 terrain factors and 131 recorded floods; tested on held-out areas (ROC AUC 0.98) | Python, rasterio, scikit-learn, Optuna, Sentinel-2 |
-| [Employee Churn Prediction](https://github.com/vasuchauhan/Employee_Churn_Prediction_GCP) | End-to-end churn model with a live dashboard for HR teams | BigQuery, Python, PyCaret, Looker Studio |
+| [Employee Churn Prediction](https://github.com/vasuchauhan/Employee_Churn_Prediction_GCP) | Predicts which employees are likely to leave; on held-out employees, finds 92% of leavers at 97% precision after removing duplicate records that leaked into the test set | Python, scikit-learn, BigQuery, Looker Studio |
 | [HR Analytics: Work Absenteeism](https://github.com/vasuchauhan/HR_Analytics-Work_Absenteeism) | SQL analysis and an interactive dashboard on absenteeism drivers | SQL, Power BI |
 
 ## Tools
